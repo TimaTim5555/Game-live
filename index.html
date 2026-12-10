@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game live | Компьютерный клуб в Алматы</title>
+<meta name="description" content="Game live — компьютерный клуб в Алматы. Почасовая игра, акция 2+1 и абонементы.">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top" aria-label="Game live"><span class="mark" aria-hidden="true">G</span>GAME<span class="accent">LIVE</span></a>
+<nav id="nav" aria-label="Навигация"><a href="#halls" data-t="services">Тарифы</a><a href="#club" data-t="about">О нас</a><a href="#reviews" data-t="reviews">Отзывы</a><a href="#pricing" data-t="cost">Стоимость</a><a href="#contacts" data-t="contacts">Контакты</a><a class="nav-wa" href="https://wa.me/" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.2-4.4a8.5 8.5 0 1 1 15.8-4.3Z"/><path d="M9 8.3c-.7.4-.8 1.3-.3 2.4a8 8 0 0 0 4.4 4.3c1.1.5 2 .2 2.5-.5l-.1-.6-1.9-.9-.7.7a6 6 0 0 1-2.7-2.6l.7-.7-1-1.9L9 8.3Z"/></svg><span>WhatsApp</span></a></nav>
+<div class="controls"><div class="langs" aria-label="Язык"><button id="ru" aria-pressed="true">RU</button><button id="kk" aria-pressed="false">KZ</button></div><button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню">☰</button></div>
+</div></header>
+<main id="top">
+<section class="hero"><div class="hero-slideshow" aria-hidden="true"><div class="hero-slide hero-common"></div><div class="hero-slide hero-boot"></div><div class="hero-slide hero-vip"></div></div><div class="wrap hero-copy">
+<p class="eyebrow" data-t="location">КОМПЬЮТЕРНЫЙ КЛУБ · АЛМАТЫ</p>
+<h1><span data-t="hero1">Время</span> <em data-t="hero2">играть.</em></h1>
+<p class="lead" data-t="lead">Собери команду на вечер. Выбери игровое время и рассчитай стоимость.</p>
+<div id="quick"></div>
+</div></section>
+<section class="wrap pricing" id="halls"><h2 id="hallHeading" data-t="hallTitle">Тарифы по залам</h2><p class="muted" data-t="demoHalls">Залы и вместимость приведены для примера.</p><div id="hallCards" class="cards" role="group" aria-labelledby="hallHeading"></div><div class="hall-action"><a class="primary" href="#pricing" data-t="select">Выбрать</a></div></section>
+
+<section id="club" class="club"><div class="wrap club-inner">
+ <div><h2 data-t="clubTitle">О компьютерном клубе</h2><p class="club-address" data-t="address">Алматы · ул. Сатпаева, 30</p></div>
+ <div class="club-copy"><p data-t="clubText"></p><p data-t="clubVisit"></p></div>
+ <div class="club-formats">
+ <div><h3 data-t="clubSoloTitle">Игра в своём темпе</h3><p data-t="clubSolo"></p></div>
+ <div><h3 data-t="clubTeamTitle">Тренировка команды</h3><p data-t="clubTeam"></p></div>
+ <div><h3 data-t="clubPrivateTitle">Вечер своей компанией</h3><p data-t="clubPrivate"></p></div>
+ </div>
+ </div></section>
+<section class="reviews" id="reviews" aria-labelledby="reviewsTitle"><div class="wrap reviews-layout"><h2 id="reviewsTitle" data-t="reviews">Отзывы</h2><div class="review-track" id="reviewCards"></div></div></section>
+<section class="pricing pricing-band" id="pricing"><div class="wrap pricing-layout"><div class="pricing-intro"><h2 data-t="priceTitle">Тарифы и абонементы</h2>
+<p class="muted" data-t="demo">Цены, график и условия пакетов приведены для примера.</p>
+<div class="tabs" aria-label="Категории тарифов"><button data-tab="visit" aria-pressed="true" data-t="visit">Разовый визит</button><button data-tab="pass" aria-pressed="false" data-t="pass">Абонементы</button></div>
+</div><div id="cards" class="cards"></div></div></section>
+<section id="faq" class="wrap faq"><h2 data-t="faqTitle">Частые вопросы</h2><div><details><summary data-t="q1">Как работает акция 2+1?</summary><p data-t="a1">В демо-пакете вы играете три часа подряд и оплачиваете два. Стоимость рассчитывается за каждое место.</p></details><details><summary data-t="q2">Можно выбрать несколько мест?</summary><p data-t="a2">В форме разового визита можно указать от одного до пяти мест. Абонемент рассчитывается на одного игрока.</p></details><details><summary data-t="q3">Сайт подтверждает бронь?</summary><p data-t="a3">Форма готовит демонстрационную заявку. Расписание в ней примерное, данные остаются в памяти страницы и никуда не отправляются.</p></details></div></section>
+
+
+</main>
+<footer class="site-end">
+<div class="wrap end-layout">
+<section class="end-booking" aria-labelledby="endBookingHeading">
+<h2 id="endBookingHeading" data-t="endBookingTitle">Забронируй место</h2>
+<p data-t="endBookingText">Выбери зал и удобное время для себя и своей команды.</p>
+<button type="button" class="primary" data-book data-t="book">Забронировать место</button>
+</section>
+<section id="contacts" class="end-contacts" aria-labelledby="contactHeading">
+<h2 id="contactHeading" data-t="contacts">Контакты</h2>
+<address><span data-t="address">Алматы · ул. Сатпаева, 30</span><span>+7 (727) 000-00-00</span><span>team@gamelive.example</span></address>
+<p class="end-example" data-t="contactExample">Пример контактных данных</p>
+<div class="contact-actions"><a class="primary wa" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a><a class="secondary" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></div>
+</section>
+</div>
+<div class="wrap footer end-bottom"><a class="brand" href="#top" aria-label="Game Live"><span class="mark" aria-hidden="true">G</span>GAME<span class="accent">LIVE</span></a><span data-t="city">Алматы, Казахстан</span></div>
+</footer>
+<a class="wa-float" href="https://wa.me/" target="_blank" rel="noopener"><span aria-hidden="true">☎</span><span data-t="messageUs">Напишите нам</span></a><div id="quickPopup" class="quick-popup" role="dialog" tabindex="-1" hidden></div><dialog id="booking" aria-labelledby="dialogTitle"><div class="dialog-head"><span id="progress"></span><button class="close" type="button" aria-label="Закрыть">×</button></div><h2 id="dialogTitle"></h2><p class="muted" id="dialogNote"></p><form id="flow" novalidate></form></dialog>
+</body>
+</html>
