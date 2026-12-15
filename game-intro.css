@@ -65,31 +65,6 @@
 
 .masthead .hero-copy{isolation:isolate}
 
-.game-logo-wall{
- position:absolute;inset:-5% -3%;display:grid;
- grid-template-columns:repeat(6,minmax(0,1fr));
- grid-template-rows:repeat(6,minmax(0,1fr));
- align-items:center;justify-items:center;
- overflow:hidden;pointer-events:none;z-index:-1;
- opacity:.44;filter:blur(1.25px);
-}
-.game-logo{
- --tilt:-12deg;--drift-x:-15px;--drift-y:12px;--duration:7s;--phase:-1.7s;
- width:82%;height:66%;min-width:0;min-height:0;object-fit:contain;
- rotate:var(--tilt);
-}
-.game-logo:nth-child(3n+2){--tilt:11deg;--drift-x:17px;--drift-y:-10px;--duration:9s;--phase:-3.2s;width:73%}
-.game-logo:nth-child(4n+3){--tilt:-6deg;--drift-x:8px;--drift-y:15px;--duration:6.4s;--phase:-4.1s;opacity:.72}
-.game-logo:nth-child(5n){--tilt:15deg;--duration:8.3s;--phase:-.5s;width:69%;opacity:.78}
-@media(prefers-reduced-motion:no-preference){
- .masthead::before{inset:-48px;translate:var(--scene-bg-x,0px) var(--scene-bg-y,0px)}
- .game-logo-wall{translate:var(--scene-graffiti-x,0px) var(--scene-graffiti-y,0px)}
- .game-logo{animation:game-logo-drift var(--duration) ease-in-out var(--phase) infinite alternate}
-}
-@keyframes game-logo-drift{
- from{translate:0 0}
- to{translate:var(--drift-x) var(--drift-y)}
-}
 @media(max-width:1100px){
  header .menu{display:block}
  header nav{display:none;position:absolute;inset:100% 0 auto;background:#170e22;padding:16px 18px;flex-direction:column;align-items:stretch;gap:10px}
@@ -97,11 +72,9 @@
 
 }
 @media(max-width:580px){
- .game-logo-wall{inset:-2% -4%;opacity:.43;filter:blur(.8px);grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(9,minmax(0,1fr))}
- .game-logo{width:85%;height:73%;--drift-x:8px;--drift-y:-7px}
 }
 .masthead .hero-copy{z-index:1}
-.masthead .game-logo-wall{z-index:0}
+
 
 
 @media(max-width:580px){
@@ -129,7 +102,7 @@ header .header-book:hover{background:#ccf9dd;color:#143523}
  header .header-book{font-size:.58rem}
 }
 @media(prefers-reduced-motion:no-preference){
- .masthead .game-logo-wall{animation:hero-background-entry .86s ease-out 3.23s both}
+ .masthead .hero-atmosphere{animation:hero-background-entry .86s ease-out 3.23s both}
  .masthead .wordmark-belt .wordmark-copy:first-child .wordmark-letters{
   animation:wordmark-settle .86s ease-in-out 5.99s both;
  }
@@ -141,7 +114,7 @@ header .header-book:hover{background:#ccf9dd;color:#143523}
  .masthead .masthead-meta > *{animation:game-hero-entry .72s cubic-bezier(.22,.7,.25,1) 7.12s both}
  .masthead .masthead-meta > .primary{animation-delay:7.30s}
  html.game-interrupted .masthead .masthead-meta > *{animation:none}
- html.game-interrupted .masthead :is(.game-logo-wall,.wordmark-copy:nth-child(2),.wordmark-copy:first-child .wordmark-letters,.wordmark-copy:first-child .wordmark-letters > span){animation:none}
+ html.game-interrupted .masthead :is(.hero-atmosphere,.wordmark-copy:nth-child(2),.wordmark-copy:first-child .wordmark-letters,.wordmark-copy:first-child .wordmark-letters > span){animation:none}
  html.game-interrupted .masthead .wordmark-belt{animation-delay:0s}
 }
 @keyframes hero-background-entry{from{opacity:0}}
@@ -165,3 +138,69 @@ header .header-book:hover{background:#ccf9dd;color:#143523}
  from{visibility:hidden}
  to{visibility:visible}
 }
+
+.masthead{background:#100e17}
+.masthead::before{
+ inset:0;animation:none;transform:none;background:#100e17;
+}
+.hero-atmosphere{
+ position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;
+ background:radial-gradient(ellipse at 74% 33%,#3c2363 0,transparent 63%),#100e17;
+}
+.hero-lightfield,.hero-prisms{position:absolute;inset:-12%}
+.hero-lightfield{
+ translate:var(--scene-bg-x,0px) var(--scene-bg-y,0px);
+ filter:blur(clamp(10px,1.8vw,27px));
+}
+.hero-lightfield i,.hero-prisms i{position:absolute;display:block;inset:0}
+.hero-lightfield i:nth-child(1){
+ background:linear-gradient(129deg,transparent 43%,#7531e05e 47%,#a575fca8 50%,#d0afffc7 51.2%,#9254f08a 53%,transparent 60%);
+}
+.hero-lightfield i:nth-child(2){
+ background:linear-gradient(143deg,transparent 54%,#5235db50 59%,#7183ffb0 62%,#a9bcffd0 63%,#5769ef78 65%,transparent 73%);
+}
+.hero-lightfield i:nth-child(3){
+ background:radial-gradient(ellipse at 12% 70%,#a955ec70 0,transparent 39%);
+}
+.hero-prisms{translate:var(--scene-prisms-x,0px) var(--scene-prisms-y,0px)}
+.hero-prisms i:first-child{
+ background:linear-gradient(152deg,#c2a0ffa8,#593da85c 37%,#272c6740 80%);
+ clip-path:polygon(86% 0,99% 0,57% 91%,46% 83%);
+}
+.hero-prisms i:nth-child(2){
+ background:linear-gradient(135deg,#6653c8a0,transparent 70%);
+ clip-path:polygon(2% 87%,29% 39%,35% 42%,11% 98%,0 100%);
+}
+.hero-floor{
+ position:absolute;inset:55% -30% -43%;transform:perspective(480px) rotateX(59deg);
+ transform-origin:50% 0;opacity:.48;translate:var(--scene-floor-x,0px) var(--scene-floor-y,0px);
+ background:repeating-linear-gradient(90deg,#ac87ff29 0 1px,transparent 1px 8%),repeating-linear-gradient(0deg,#ac87ff31 0 1px,transparent 1px 16%);
+ mask-image:linear-gradient(transparent,#000 50%,transparent 100%);
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero-lightfield i{animation:hero-light-sweep 13s ease-in-out infinite alternate}
+ .hero-lightfield i:nth-child(2){animation-delay:-6.5s;animation-duration:16s}
+ .hero-prisms i{animation:hero-prism-drift 16s ease-in-out infinite alternate}
+ .hero-prisms i:nth-child(2){animation-delay:-7s}
+}
+@keyframes hero-light-sweep{
+ from{transform:translate(-6%,2%) scale(1.03)}
+ to{transform:translate(8%,-5%) scale(1.14)}
+}
+@keyframes hero-prism-drift{
+ from{transform:translateX(-1.5%);opacity:.68}
+ to{transform:translateX(2%);opacity:1}
+}
+@media(max-width:680px){
+ .hero-atmosphere{background:radial-gradient(ellipse at 72% 36%,#332054 0,transparent 68%),#100e17}
+ .hero-prisms{inset:-8% -26%}
+}
+
+.hero-atmosphere::after{
+ content:"";position:absolute;inset:0;
+ background:
+  radial-gradient(ellipse at 50% 48%,#100e17a8 0%,#100e1755 36%,transparent 68%),
+  linear-gradient(to top,#100e17bf,transparent 42%);
+}
+.masthead .masthead-meta .eyebrow{text-shadow:0 2px 12px #090611,0 1px 3px #090611}
+.masthead .masthead-meta .primary{box-shadow:0 9px 28px #080512aa}

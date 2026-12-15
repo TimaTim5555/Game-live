@@ -29,14 +29,14 @@ let sceneFrame = 0;
 
 function drawScene() {
   sceneFrame = 0;
-  pointerPosition.x += (pointerTarget.x - pointerPosition.x) * .105;
-  pointerPosition.y += (pointerTarget.y - pointerPosition.y) * .105;
+  pointerPosition.x += (pointerTarget.x - pointerPosition.x) * .12;
+  pointerPosition.y += (pointerTarget.y - pointerPosition.y) * .12;
   const settled = Math.max(
     Math.abs(pointerPosition.x - pointerTarget.x),
     Math.abs(pointerPosition.y - pointerTarget.y)
   ) < .001;
   if (settled) Object.assign(pointerPosition, pointerTarget);
-  for (const [layer, x, y] of [['bg', 42, 28], ['graffiti', -25, 15]]) {
+  for (const [layer, x, y] of [['bg', 76, 46], ['prisms', -43, 27], ['floor', 15, -9]]) {
     scene.style.setProperty('--scene-' + layer + '-x', pointerPosition.x * x + 'px');
     scene.style.setProperty('--scene-' + layer + '-y', pointerPosition.y * y + 'px');
   }
