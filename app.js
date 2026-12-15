@@ -1,11 +1,11 @@
 const ru = {
-pricing:'Тарифы',club:'О клубе',faq:'Вопросы',illustration:'Иллюстрация',location:'Компьютерный клуб · Алматы',hero1:'Время',hero2:'играть.',lead:'Собери команду на вечер или загляни на один матч. Выбери игровое время и рассчитай стоимость визита.',book:'Выбрать время',formats:'Форматы игры',priceTitle:'Тарифы и абонементы',demo:'Цены, график и условия пакетов приведены для примера.',visit:'Разовый визит',pass:'Абонементы',clubTitle:'Для соло и для команды',clubText:'Game live — компьютерный клуб в Алматы. Планируешь короткую сессию, вечер с друзьями или регулярные тренировки? Выбери тариф и укажи, сколько игровых мест нужно.',stepPlan:'Тариф',stepTime:'Дата и время',stepDetails:'Данные заявки',faqTitle:'Частые вопросы',q1:'Как работает акция 2+1?',a1:'В демо-пакете вы играете три часа подряд и оплачиваете два. Стоимость рассчитывается за каждое место.',q2:'Можно выбрать несколько мест?',a2:'В демо доступны до пяти мест в общем зале и буткемпе, до трёх в VIP-зале. Абонемент рассчитан на одного игрока в общем зале.',q3:'Сайт подтверждает бронь?',a3:'Форма готовит демонстрационную заявку. Расписание в ней примерное, данные остаются в памяти страницы и никуда не отправляются.',last:'Запланируй свою игру',lastText:'Подбери время и посмотри итоговую стоимость для всей команды.',city:'Алматы, Казахстан',
+pricing:'Тарифы',club:'О клубе',faq:'Вопросы',illustration:'Иллюстрация',location:'Компьютерный клуб Алматы',hero1:'Время',hero2:'играть.',lead:'Собери команду на вечер или загляни на один матч. Выбери игровое время и рассчитай стоимость визита.',book:'Выбрать время',formats:'Форматы игры',priceTitle:'Тарифы и абонементы',demo:'Цены, график и условия пакетов приведены для примера.',visit:'Разовый визит',pass:'Абонементы',clubTitle:'Для соло и для команды',clubText:'Game live — компьютерный клуб в Алматы. Планируешь короткую сессию, вечер с друзьями или регулярные тренировки? Выбери тариф и укажи, сколько игровых мест нужно.',stepPlan:'Тариф',stepTime:'Дата и время',stepDetails:'Данные заявки',faqTitle:'Частые вопросы',q1:'Как работает акция 2+1?',a1:'Играете три часа подряд по цене двух. Стоимость рассчитывается за каждое место.',q2:'Можно выбрать несколько мест?',a2:'В демо доступны до пяти мест в общем зале и буткемпе, до трёх в VIP-зале. Абонемент рассчитан на одного игрока в общем зале.',q3:'Сайт подтверждает бронь?',a3:'Форма помогает выбрать зал и время и рассчитать стоимость. Наличие мест и бронь подтверждает администратор клуба.',last:'Запланируй свою игру',lastText:'Подбери время и посмотри итоговую стоимость для всей команды.',city:'Алматы, Казахстан',
 hour:'Почасовой',hourText:'От 1 до 6 часов игры на выбранное количество мест.',deal:'Акция 2+1',dealText:'Три часа подряд по цене двух. Сумма указана за одно место.',month:'На месяц',monthText:'20 игровых часов на одного игрока в течение месяца.',half:'На полгода',halfText:'120 игровых часов на одного игрока в течение шести месяцев.',year:'На год',yearText:'240 игровых часов на одного игрока в течение года.',rec:'Рекомендуем',perHour:'/ час',perThree:'/ 3 часа',perPass:'/ абонемент',select:'Выбрать',
 nav:'Навигация',language:'Язык',categories:'Категории тарифов',menu:'Меню',close:'Закрыть',image:'Иллюстрация игрового зала',pageTitle:'Game live | Компьютерный клуб в Алматы',description:'Game live — компьютерный клуб в Алматы. Почасовая игра, акция 2+1 и абонементы.',
 step:'Шаг',of:'из',setup:'Спланируй визит',passSetup:'Выбери абонемент',note:'Демо · время Алматы. Примерный график 10:00–02:00.',passNote:'Укажи желаемую дату начала абонемента.',plan:'Тариф',seats:'Игровых мест',hours:'Часов игры',date:'Дата визита',startDate:'Дата начала',time:'Время',pickDate:'Сначала выбери дату',noSlots:'Нет доступного времени. Выбери другую дату.',name:'Имя',phone:'Телефон',comment:'Комментарий (необязательно)',clear:'Очистить',estimate:'Примерная стоимость',next:'Далее',back:'Назад',submit:'Подготовить заявку',contactNote:'Используй тестовые данные. Форма не отправляет заявку.',review:'Проверь заявку',reviewNote:'Проверь тариф, дату и данные перед подтверждением.',done:'Заявка подготовлена',doneNote:'Это демонстрационная заявка. Бронирование и оплата не выполнялись.',home:'На главную',required:'Заполни это поле.',badPhone:'Введи номер из 10 или 11 цифр.',badDate:'Выбери дату в ближайшие 30 дней.',badTime:'Выбери доступное время.'
 };
 const kk = {
-pricing:'Тарифтер',club:'Клуб туралы',faq:'Сұрақтар',illustration:'Иллюстрация',location:'Компьютер клубы · Алматы',hero1:'Ойын',hero2:'уақыты.',lead:'Кешке команда жина немесе бір матчқа кел. Ойын уақытын таңдап, келу құнын есепте.',book:'Уақытты таңдау',formats:'Ойын форматтары',priceTitle:'Тарифтер мен абонементтер',demo:'Бағалар, жұмыс кестесі және пакет шарттары мысал ретінде берілген.',visit:'Бір реттік келу',pass:'Абонементтер',clubTitle:'Жеке ойынға да, командаға да',clubText:'Game live — Алматыдағы компьютер клубы. Қысқа ойын, достарыңмен кеш немесе тұрақты жаттығу жоспарласаң, тарифті таңдап, қанша ойын орны қажет екенін көрсет.',stepPlan:'Тариф',stepTime:'Күн мен уақыт',stepDetails:'Өтінім деректері',faqTitle:'Жиі қойылатын сұрақтар',q1:'2+1 акциясы қалай жұмыс істейді?',a1:'Демо пакетте қатарынан үш сағат ойнап, екі сағаттың ақысын төлейсің. Құн әр орынға жеке есептеледі.',q2:'Бірнеше орын таңдауға бола ма?',a2:'Демо нұсқада жалпы зал мен буткемпте беске дейін, VIP залда үшке дейін орын бар. Абонемент жалпы залда бір ойыншыға жарамды.',q3:'Сайт броньды растай ма?',a3:'Нысан демо өтінім дайындайды. Кесте үлгі ретінде берілген, деректер бет жадында қалып, ешқайда жіберілмейді.',last:'Ойыныңды жоспарла',lastText:'Уақытты таңдап, бүкіл команда үшін жалпы құнын көр.',city:'Алматы, Қазақстан',
+pricing:'Тарифтер',club:'Клуб туралы',faq:'Сұрақтар',illustration:'Иллюстрация',location:'Компьютер клубы Алматы',hero1:'Ойын',hero2:'уақыты.',lead:'Кешке команда жина немесе бір матчқа кел. Ойын уақытын таңдап, келу құнын есепте.',book:'Уақытты таңдау',formats:'Ойын форматтары',priceTitle:'Тарифтер мен абонементтер',demo:'Бағалар, жұмыс кестесі және пакет шарттары мысал ретінде берілген.',visit:'Бір реттік келу',pass:'Абонементтер',clubTitle:'Жеке ойынға да, командаға да',clubText:'Game live — Алматыдағы компьютер клубы. Қысқа ойын, достарыңмен кеш немесе тұрақты жаттығу жоспарласаң, тарифті таңдап, қанша ойын орны қажет екенін көрсет.',stepPlan:'Тариф',stepTime:'Күн мен уақыт',stepDetails:'Өтінім деректері',faqTitle:'Жиі қойылатын сұрақтар',q1:'2+1 акциясы қалай жұмыс істейді?',a1:'Қатарынан үш сағат ойнап, екі сағаттың ақысын төлейсің. Құн әр орынға жеке есептеледі.',q2:'Бірнеше орын таңдауға бола ма?',a2:'Демо нұсқада жалпы зал мен буткемпте беске дейін, VIP залда үшке дейін орын бар. Абонемент жалпы залда бір ойыншыға жарамды.',q3:'Сайт броньды растай ма?',a3:'Нысан зал мен уақытты таңдауға және құнын есептеуге көмектеседі. Бос орын мен броньды клуб әкімшісі растайды.',last:'Ойыныңды жоспарла',lastText:'Уақытты таңдап, бүкіл команда үшін жалпы құнын көр.',city:'Алматы, Қазақстан',
 hour:'Сағаттық тариф',hourText:'Таңдалған орындарда 1 сағаттан 6 сағатқа дейін ойнау.',deal:'2+1 акциясы',dealText:'Екі сағаттың бағасына үш сағат қатарынан ойна. Баға бір орынға көрсетілген.',month:'Бір айға',monthText:'Бір ойыншыға бір ай ішінде 20 ойын сағаты.',half:'Жарты жылға',halfText:'Бір ойыншыға алты ай ішінде 120 ойын сағаты.',year:'Бір жылға',yearText:'Бір ойыншыға бір жыл ішінде 240 ойын сағаты.',rec:'Ұсынамыз',perHour:'/ сағат',perThree:'/ 3 сағат',perPass:'/ абонемент',select:'Таңдау',
 nav:'Навигация',language:'Тіл',categories:'Тариф санаттары',menu:'Мәзір',close:'Жабу',image:'Ойын залының иллюстрациясы',pageTitle:'Game live | Алматыдағы компьютер клубы',description:'Game live — Алматыдағы компьютер клубы. Сағаттық ойын, 2+1 акциясы және абонементтер.',
 step:'Қадам',of:'/',setup:'Келу уақытын жоспарла',passSetup:'Абонементті таңда',note:'Демо · Алматы уақыты. Үлгі кесте 10:00–02:00.',passNote:'Абонементтің басталу күнін көрсет.',plan:'Тариф',seats:'Ойын орындары',hours:'Ойын сағаты',date:'Келу күні',startDate:'Басталу күні',time:'Уақыт',pickDate:'Алдымен күнді таңда',noSlots:'Бос уақыт жоқ. Басқа күнді таңда.',name:'Аты',phone:'Телефон',comment:'Пікір (міндетті емес)',clear:'Тазарту',estimate:'Шамамен құны',next:'Келесі',back:'Артқа',submit:'Өтінімді дайындау',contactNote:'Сынақ деректерін пайдалан. Нысан өтінімді жібермейді.',review:'Өтінімді тексер',reviewNote:'Растамас бұрын тарифті, күнді және деректерді тексер.',done:'Өтінім дайын',doneNote:'Бұл демо өтінім. Бронь жасалған жоқ, төлем алынған жоқ.',home:'Басты бетке',required:'Осы өрісті толтыр.',badPhone:'10 немесе 11 цифрдан тұратын нөмірді енгіз.',badDate:'Алдағы 30 күн ішінен күнді таңда.',badTime:'Бос уақытты таңда.'
@@ -27,12 +27,12 @@ const $ = selector => document.querySelector(selector);
 const dialog = $('#booking'), form = $('#flow');
 const plans = {
  hour:{price:1000,unit:'perHour',group:'visit'},
- deal:{price:2000,unit:'perThree',group:'visit',featured:true},
+ deal:{price:2000,unit:'perThree',group:'visit'},
  month:{price:16000,unit:'perPass',group:'pass'},
  half:{price:84000,unit:'perPass',group:'pass'},
  year:{price:144000,unit:'perPass',group:'pass'}
 };
-let language = 'ru', tab = 'visit', stage = 0, opener;
+let language = 'ru', stage = 0, opener;
 const fresh = () => ({hall:'common',plan:'hour',seats:'1',hours:'1',date:'',time:'',name:'',phone:'',comment:''});
 let draft = fresh();
 const tr = key => (language === 'ru' ? ru : kk)[key];
@@ -63,18 +63,27 @@ function slots() {
  return result;
 }
 function drawCards() {
- document.querySelectorAll('[data-tab]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.tab === tab)));
- $('#cards').dataset.group = tab;
- $('#cards').innerHTML = '<p class="pricing-note muted">'+(tab==='pass'?tr('ratesPass'):tr('ratesNote')+' · '+tr(pricingHall()))+'</p>'+Object.entries(plans).filter(([,plan]) => plan.group === tab).map(([id,plan]) =>
-  '<article class="card '+ (plan.featured ? 'featured' : '') +'"><span class="offer">'+ (plan.featured ? tr('rec') : '') +'</span><h3>'+tr(id)+'</h3><div><strong>'+money(plan.group==='pass'?plan.price:halls[pricingHall()].rate*(id==='deal'?2:1))+'</strong> <span class="muted">'+tr(plan.unit)+'</span></div><p>'+tr(id+'Text')+'</p><button class="secondary" data-book="'+id+'">'+tr('select')+'</button></article>'
- ).join('');
+ const hall = pricingHall();
+ $('#pricingHall').textContent = tr('ratesNote') + ' · ' + tr(hall);
+ for (const [group, container] of [['visit', $('#cards')], ['pass', $('#passCards')]]) {
+   container.innerHTML = Object.entries(plans).filter(([, plan]) => plan.group === group).map(([id, plan], index) => {
+     const popular = id === 'deal' || id === 'half';
+     const selected = draft.plan === id;
+     const price = group === 'pass' ? plan.price : halls[hall].rate * (id === 'deal' ? 2 : 1);
+     return `<button class="plan-card${popular ? ' popular' : ''}" type="button" data-book="${id}" data-reveal-order="${index}" aria-pressed="${selected}">
+       <span class="plan-top"><strong>${tr(id)}</strong></span>
+       <span class="plan-price"><span class="price-counter" data-price="${price}" data-price-label="${money(price)}"><span class="visually-hidden">${money(price)}</span><span data-price-result aria-hidden="true">${money(price)}</span></span> <small>${tr(plan.unit)}</small></span>
+       ${popular ? '<span class="popular-tag">' + tr('popularPlan') + '</span>' : ''}
+     </button>`;
+   }).join('');
+ }
 }
 function translate() {
  document.documentElement.lang = language;
  document.title = tr('pageTitle');
  $('meta[name=description]').content = tr('description');
  document.querySelectorAll('[data-t]').forEach(el => el.textContent = tr(el.dataset.t));
- for (const [selector,key] of [['nav','nav'],['.langs','language'],['.tabs','categories'],['.menu','menu'],['.close','close']]) $(selector).setAttribute('aria-label',tr(key));
+ for (const [selector,key] of [['nav','nav'],['.langs','language'],['.menu','menu'],['.close','close']]) $(selector).setAttribute('aria-label',tr(key));
  for (const id of ['ru','kk']) $('#'+id).setAttribute('aria-pressed',String(id === language));
  drawCards(); drawHalls(); drawQuick(); drawReviews();
  if (dialog.open) render();
@@ -205,8 +214,7 @@ function menu(open) {
 document.addEventListener('click',event=>{
  const target = event.target.closest('button, nav a');
  if (!target) { if (!event.target.closest('header')) menu(false); return; }
- if (target.matches('[data-book]')) openBooking(target);
- if (target.matches('[data-tab]')) { tab = target.dataset.tab; drawCards(); }
+ if (target.matches('[data-book]')) { event.preventDefault(); openBooking(target); }
  if (target.id==='ru'||target.id==='kk') { language=target.id; translate(); }
  if (target.matches('.menu')) menu(target.getAttribute('aria-expanded')==='false');
  if (target.matches('nav a')) menu(false);
@@ -227,12 +235,12 @@ dialog.addEventListener('close',()=>{
  dialog.returnValue='';
  if(stage===3) draft=fresh();
  const inQuick=opener?.closest('#quick');
- const inPricing=opener?.closest('#cards');
+ const inPricing=opener?.closest('.plan-grid');
  drawQuick();
  drawCards(); drawHalls();
  if(!restore)return;
  if(inQuick) $('#quick [data-book]').focus();
- else if(inPricing) ($('#cards [data-book="'+opener.dataset.book+'"]') || $('.tabs [aria-pressed=true]')).focus();
+ else if(inPricing) inPricing.querySelector('[data-book="'+opener.dataset.book+'"]')?.focus();
  else opener?.focus();
 });
 document.addEventListener('keydown',event=>{if(event.key==='Escape' && $('#nav').classList.contains('open')) {menu(false);$('.menu').focus();}});
@@ -241,11 +249,11 @@ function setHall(id){
  if(id && Number(draft.seats)>halls[id].max) draft.seats='';
 }
 function drawHalls(){
- $('#hallCards').innerHTML=Object.keys(halls).map(id=>'<label class="card hall-card"><input type="radio" name="hall-card" value="'+id+'" '+(draft.hall===id?'checked':'')+'><span class="hall-photo '+id+'" role="img" aria-label="'+tr(id)+' · '+tr('illustration')+'"></span><strong>'+tr(id)+'</strong><span class="muted">'+tr(id+'Text')+'</span></label>').join('');
+ $('#hallCards').innerHTML=Object.keys(halls).map((id,index)=>'<label data-reveal-order="'+index+'" class="card hall-card"><input type="radio" name="hall-card" value="'+id+'" '+(draft.hall===id?'checked':'')+'><span class="hall-photo '+id+'" role="img" aria-label="'+tr(id)+' · '+tr('illustration')+'"></span><strong>'+tr(id)+'</strong>'+(id==='common'?'':'<span class="muted">'+tr(id+'Capacity')+'</span>')+'</label>').join('');
 }
 function drawReviews(){
- const cards=['r1','r2','r3','r4'].map((id,i)=>'<article class="review-card"><span class="stars" aria-hidden="true">★★★★★</span><p>'+tr(id)+'</p><strong>'+tr('reviewExample')+' · '+tr(['boot','common','vip','deal'][i])+'</strong></article>');
- $('#reviewCards').innerHTML=[cards.slice(0,2),cards.slice(2)].map((column,index)=>{
+ const cards=['r1','r2','r5','r7','r3','r4','r6','r8'].map((id,i)=>'<article class="review-card"><span class="stars" aria-hidden="true">★★★★★</span><p>'+tr(id)+'</p><strong>'+tr('reviewExample')+' · '+tr(['boot','common','deal','boot','vip','deal','vip','common'][i])+'</strong></article>');
+ $('#reviewCards').innerHTML=[cards.slice(0,4),cards.slice(4)].map((column,index)=>{
    const content=column.join('');
    return '<div class="review-column" tabindex="0" aria-label="'+tr('reviews')+'"><div class="review-stream '+(index===0?'reviews-up':'reviews-down')+'"><div class="review-set">'+content+'</div><div class="review-set duplicate" aria-hidden="true">'+content+'</div></div></div>';
  }).join('');
